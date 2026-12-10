@@ -1,12 +1,12 @@
 # Shroom and Gloom 얼리 액세스 한국어 패치
 
-Windows Steam **0.7.3 / 빌드 27063374**(0.7.4 패치 노트 시점)용 비공식 유저 한글화입니다. 현재 버전은 **v0.2.0-beta.1**입니다.
+Windows Steam **0.7.3 / 빌드 27063374**용 비공식 유저 한글화입니다. 현재 버전은 **v0.2.0-beta.1**입니다.
 
 카드 이름과 효과, 키워드 툴팁, 적, 대화, UI를 번역합니다. 번역 문구 3,151개를 수록했으며, 제작진 이름·기호·키 이름·의도적인 글자 깨짐 연출 등 92개는 원문을 유지합니다. 모든 카드 조합과 후반 이벤트를 실기 검증한 것은 아닙니다.
 
-> **임시 패치 안내:** 개발사는 0.7.4 패치 노트에서 한국어 등 추가 언어 요청을 확인했으며, 정식 출시(1.0)까지 가능한 많은 언어를 지원하겠다고 밝혔습니다. 이 패치는 **공식 한국어 지원 전까지 쓰는 비공식 임시 패치**입니다. 공식 한국어가 나오면 이 패치를 제거하고 공식 번역을 사용하세요.
+> **임시 패치 안내:** 개발사는 0.7.3 패치 노트에서 한국어 등 추가 언어 요청을 확인했으며, 정식 출시(1.0)까지 가능한 많은 언어를 지원하겠다고 밝혔습니다. 이 패치는 **공식 한국어 지원 전까지 쓰는 비공식 임시 패치**입니다. 공식 한국어가 나오면 이 패치를 제거하고 공식 번역을 사용하세요.
 >
-> “For all the players that have requested other translations, we've heard you, and have been so happy to hear that we have dedicated communities around the world waiting to play the game in their native languages. Special shout out to the French, Korean, Spanish and Italian Shroomers that have been showing their support for the project. We appreciate you all, and thank you for your patience. We hope we will be able to support as many languages as we possibly can by the time Shroom and Gloom reaches 1.0.” — Shroom and Gloom 0.7.4 패치 노트 중
+> “For all the players that have requested other translations, we've heard you, and have been so happy to hear that we have dedicated communities around the world waiting to play the game in their native languages. Special shout out to the French, Korean, Spanish and Italian Shroomers that have been showing their support for the project. We appreciate you all, and thank you for your patience. We hope we will be able to support as many languages as we possibly can by the time Shroom and Gloom reaches 1.0.” — Shroom and Gloom 0.7.3 패치 노트 중
 
 > **v0.2.0부터 설치 방식이 바뀌었습니다.** 게임 0.7.3부터 메타데이터가 암호화되어 BepInEx 기반 패치(v0.1.x)가 동작하지 않습니다. 이번 버전은 로더 없이 **게임의 영어 문구 데이터와 보조 글꼴을 직접 한국어로 교체**합니다. 기존 v0.1.x를 설치했다면 먼저 아래 ‘이전 버전 정리’를 진행하세요.
 

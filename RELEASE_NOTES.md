@@ -4,9 +4,9 @@
 
 설치 파일은 **`ShroomAndGloom-Korean-v0.2.0-beta.1-win-x64.zip` 하나**입니다. GitHub가 자동으로 표시하는 `Source code (zip)`과 `Source code (tar.gz)`는 설치용이 아닙니다.
 
-> **임시 패치 안내:** 개발사는 0.7.4 패치 노트에서 한국어 등 추가 언어 요청을 확인했으며, 정식 출시(1.0)까지 가능한 많은 언어를 지원하겠다고 밝혔습니다. 이 패치는 **공식 한국어 지원 전까지 쓰는 비공식 임시 패치**입니다. 공식 한국어가 나오면 이 패치를 제거하고 공식 번역을 사용하세요.
+> **임시 패치 안내:** 개발사는 0.7.3 패치 노트에서 한국어 등 추가 언어 요청을 확인했으며, 정식 출시(1.0)까지 가능한 많은 언어를 지원하겠다고 밝혔습니다. 이 패치는 **공식 한국어 지원 전까지 쓰는 비공식 임시 패치**입니다. 공식 한국어가 나오면 이 패치를 제거하고 공식 번역을 사용하세요.
 >
-> “For all the players that have requested other translations, we've heard you, and have been so happy to hear that we have dedicated communities around the world waiting to play the game in their native languages. Special shout out to the French, Korean, Spanish and Italian Shroomers that have been showing their support for the project. We appreciate you all, and thank you for your patience. We hope we will be able to support as many languages as we possibly can by the time Shroom and Gloom reaches 1.0.” — Shroom and Gloom 0.7.4 패치 노트 중
+> “For all the players that have requested other translations, we've heard you, and have been so happy to hear that we have dedicated communities around the world waiting to play the game in their native languages. Special shout out to the French, Korean, Spanish and Italian Shroomers that have been showing their support for the project. We appreciate you all, and thank you for your patience. We hope we will be able to support as many languages as we possibly can by the time Shroom and Gloom reaches 1.0.” — Shroom and Gloom 0.7.3 패치 노트 중
 
 ## 이전 버전(v0.1.4-beta.1)의 문제와 수정 내용
 
