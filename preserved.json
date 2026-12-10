@@ -1,0 +1,370 @@
+{
+  "Card/MULT_ENEMY_SELF": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/MULT_CARD_SELF": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/INTENT_SUBSTITUTE_CARD_WITH_PROPERTY_GAIN": {
+    "SourceHash": "8a8de823d5ed3e12746a62ef169bcf372be0ca44f0a1236abc35df05d96928e1",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/MULT_ENEMY_NONE": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_ANY_CARD_OVERCHARGE_ENDED": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_ANY_CARD_OVERCHARGED": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_ATTACK_ENTERS_HAND": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_CAMP_ENTERS_HAND": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_CHARGE_ENTERS_HAND": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_CURSE_ENTERS_HAND": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_DATA_ENTERS_HAND": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_MOOD_ENTERS_HAND": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_PASSIVE_ENTERS_HAND": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_PICK_ENTERS_HAND": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_SEARCH_ENTERS_HAND": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_SKILL_ENTERS_HAND": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_TURRET_ENTERS_HAND": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_CREATURE_ENTERS_HAND": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_GUNK_REMOVED_ON_ANY_CARD": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_STORED_GUNK_CONSUMED": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_UNGUNKED_ANY_CARD": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_FOR_EVERY_GUNK_REMOVED": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_GUNK_REMOVED_ON_TARGET_CARD": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_ATTACK_OR_SKILL_CARD_PLAYED": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_CARD_IS_EATEN": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_CARD_IS_PLAYED": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_DISCARD": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_DISCARDED": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_ENEMY_ATTACKS": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_ENEMY_ATTACKS_ITSELF": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_ENEMY_BELOW_HEALTH": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_ENEMY_KILLS_ITSELF": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_FIVE_CARDS_PLAYED": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_FOUR_CARDS_PLAYED": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_MAX_HEALTH_INCREASES": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_MOOD_IS_DISPELLED": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_PET_IS_CREATED": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_PET_IS_DRAWN": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_PLAYER_DEALS_DAMAGE": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_PLAYER_TAKES_DAMAGE": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_PLAYER_TURN_BEGINS": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_PLAYER_TURN_ENDS": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_THREE_CARDS_PLAYED": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_WOULD_BE_DISCARDED": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_YOU_BREAK": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_YOU_DIG": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_YOU_FEED": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_YOU_FIX": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_YOU_IGNITE": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_YOU_OVERHEAL": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_YOU_REVEAL": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_YOU_SET_UP_CAMP": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_YOU_UNLOCK": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_WORD_STORE_PROTEIN": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_WORD_SWALLOW": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/TOOLTIP_WORD_DISCHARGE": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Enemy/HAZARD_REWARD_TITLE_PATIENT_ZERO_2": {
+    "SourceHash": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Enemy/TOOLTIP_STATUS_GLOOMCREATURESHIVERINGHORROR": {
+    "SourceHash": "79733cbad98c0d7f2f4126385ad00368198370a94acfae8622d2aa943d3159c8",
+    "Reason": "Intentional corrupted-symbol horror effect"
+  },
+  "Enemy/TOOLTIP_STATUS_GLOOMCREATURECREEPINGHORROR": {
+    "SourceHash": "79733cbad98c0d7f2f4126385ad00368198370a94acfae8622d2aa943d3159c8",
+    "Reason": "Intentional corrupted-symbol horror effect"
+  },
+  "Enemy/TOOLTIP_STATUS_GLOOMCREATURECOSMICHORROR": {
+    "SourceHash": "79733cbad98c0d7f2f4126385ad00368198370a94acfae8622d2aa943d3159c8",
+    "Reason": "Intentional corrupted-symbol horror effect"
+  },
+  "UI/CREDITS_SECTION_01_NAMESONLYTEXT": {
+    "SourceHash": "a683c5c5349f6f7fb903ba8a9e7e55d0ba1b8f03579f95be83f4954c33e81098",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "UI/CREDITS_SECTION_02_SUBHEADER": {
+    "SourceHash": "a683c5c5349f6f7fb903ba8a9e7e55d0ba1b8f03579f95be83f4954c33e81098",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "UI/CREDITS_SECTION_02_NAMESONLYTEXT": {
+    "SourceHash": "a0905717816b75a5e4ef211266cf238d748eec94ecb9689bfa4f98d949301c58",
+    "Reason": "Original contributor and organization names"
+  },
+  "UI/CREDITS_SECTION_03_SUBHEADER": {
+    "SourceHash": "a683c5c5349f6f7fb903ba8a9e7e55d0ba1b8f03579f95be83f4954c33e81098",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "UI/CREDITS_SECTION_03_NAMESONLYTEXT": {
+    "SourceHash": "a683c5c5349f6f7fb903ba8a9e7e55d0ba1b8f03579f95be83f4954c33e81098",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "UI/CREDITS_SECTION_04_SUBHEADER": {
+    "SourceHash": "a683c5c5349f6f7fb903ba8a9e7e55d0ba1b8f03579f95be83f4954c33e81098",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "UI/CREDITS_SECTION_04_NAMESONLYTEXT": {
+    "SourceHash": "1d35f8cbdca8062acc2944cc6e35afacf1ff7e66d1e840f9ed5a5dda4e05445a",
+    "Reason": "Original copyright and trademark notice"
+  },
+  "UI/UNKNOWN_QMARK": {
+    "SourceHash": "8a8de823d5ed3e12746a62ef169bcf372be0ca44f0a1236abc35df05d96928e1",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "World/EXPLORE_REWARD_DOOR_TOOLTIP_UNKNOWN": {
+    "SourceHash": "e270aeb347f2165574c3a5c5bf11d038bcd3acd5abfdb5ae8a1b52d91cb842f0",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "World/SPEECH_BUBBLE_FROG_KING_RANDOM_FINAL_REPEATING": {
+    "SourceHash": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "World/PATH_NAME_P4": {
+    "SourceHash": "8a8de823d5ed3e12746a62ef169bcf372be0ca44f0a1236abc35df05d96928e1",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "World/PATH_NAME_P5": {
+    "SourceHash": "e270aeb347f2165574c3a5c5bf11d038bcd3acd5abfdb5ae8a1b52d91cb842f0",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "World/PATH_NAME_PEB": {
+    "SourceHash": "1ef582f80cff146422bc4cbac3ce5d44251d687e1c5863b6708947c5fb361f91",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "World/PATH_NAME_UNKNOWN": {
+    "SourceHash": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "World/EXPLORE_REWARD_DOOR_TOOLTIP_EXCLAIM": {
+    "SourceHash": "233d26e97f6469a0a7e0369bfb9ff2504cc5e0037df310c7600d18d62deebce4",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "World/MAP_REWARD_P2_BOSS": {
+    "SourceHash": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "World/MAP_REWARD_P2_CHEST": {
+    "SourceHash": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "Card/PUNCTUATION_FULL_STOP": {
+    "SourceHash": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+    "Reason": "Punctuation"
+  },
+  "Card/PUNCTUATION_COMMA": {
+    "SourceHash": "d03502c43d74a30b936740a9517dc4ea2b2ad7168caa0a774cefe793ce0b33e7",
+    "Reason": "Punctuation"
+  },
+  "Card/TOOLTIP_TRIGGER_IF_CONSUMED": {
+    "SourceHash": "d2e2adf7177b7a8afddbc12d1634cf23ea1a71020f6a1308070a16400fb68fde",
+    "Reason": "Non-linguistic marker or unused placeholder"
+  },
+  "World/OVERGROWTH_RISK_BADGE": {
+    "SourceHash": "3de2a3e65ccc0b7dd408e39c0e6d3bda848736e0e7ebeab8827f1988a3e804a7",
+    "Reason": "Numeric badge"
+  },
+  "World/OVERGROWTH_LOCKED_BADGE": {
+    "SourceHash": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+    "Reason": "Symbol badge"
+  },
+  "UI/CONTROLS_UNASSIGNED": {
+    "SourceHash": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+    "Reason": "Symbol"
+  },
+  "UI/GLOOM_DISTORTION_UNKNOWN_NAME": {
+    "SourceHash": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
+    "Reason": "Symbol"
+  },
+  "UI/SETTINGS_MENU_ANTI_ALIASING_FXAA": {
+    "SourceHash": "1f8050fdcbe26c0e473ca6d62ba3bb0a9e8081d4c835b4271ddfca24de017f17",
+    "Reason": "Technical acronym"
+  },
+  "UI/SETTINGS_MENU_ANTI_ALIASING_SMAA": {
+    "SourceHash": "5fe1c37d5453e497789f2e1ddfc5c0f8ae5c0a769a5a14034067cb07a451b3f3",
+    "Reason": "Technical acronym"
+  },
+  "UI/CONTROLS_KEY_ESC": {
+    "SourceHash": "c5b7d0ec4f6976293bbbbbed43c8f538d66f22a8d8871d4178527e4388614c33",
+    "Reason": "Keycap label"
+  },
+  "UI/CONTROLS_KEY_CTRL": {
+    "SourceHash": "bb69fc1cad24c2d6a80bd8d6a50ae43eba927a2922dceca5365fd07db8220d19",
+    "Reason": "Keycap label"
+  },
+  "UI/CONTROLS_KEY_TAB": {
+    "SourceHash": "125fd55e6b39a03456794c7eaf2ebd0f915afdb9aa3d4e15528bb19998b78059",
+    "Reason": "Keycap label"
+  },
+  "UI/CONTROLS_KEY_ALT": {
+    "SourceHash": "c8b33fbc6e56a0e3ab37708d3d12d3d6390006e950b89b4cb2ac20178f7607fb",
+    "Reason": "Keycap label"
+  },
+  "UI/CONTROLS_KEY_SHIFT": {
+    "SourceHash": "34f4461607521e62b2645b505e7af2267f46a86bc29770063f6710c03f4f1152",
+    "Reason": "Keycap label"
+  },
+  "UI/CONTROLS_KEY_OPT": {
+    "SourceHash": "0ef80358f9a54be5f1b65f00b571a5e34617bbd369da35a7f6a5245151b7f184",
+    "Reason": "Keycap label"
+  }
+}
