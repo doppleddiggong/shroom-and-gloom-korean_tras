@@ -20732,6 +20732,18 @@
     "Links": {},
     "CardReferences": []
   },
+  "World/PROMPT_GLOOM_CONSUMES_CARD": {
+    "SourceHash": "a51ee30495b32b9124d15bebb60d720364896753b77a03827ae8d8c1a08146d0",
+    "Tokens": {},
+    "Links": {},
+    "CardReferences": []
+  },
+  "World/PROMPT_GLOOM_EXILES_CARD": {
+    "SourceHash": "725d92a1895b7b11ec0c777cebd8bd36877524215a5b97fa1c6656c9987ee185",
+    "Tokens": {},
+    "Links": {},
+    "CardReferences": []
+  },
   "World/PROMPT_WORLD_GETS_STRONGER": {
     "SourceHash": "6ca6bfcebe9476b2d146a7236a26073db10f647bde475347fa7dad38deaa79c4",
     "Tokens": {},

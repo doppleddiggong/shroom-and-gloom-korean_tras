@@ -1,6 +1,6 @@
 # Shroom and Gloom 얼리 액세스 한국어 패치
 
-Windows Steam **0.7.3 / 빌드 27063374**용 비공식 유저 한글화입니다. 현재 버전은 **v0.2.0-beta.1**입니다.
+Windows Steam **0.7.5 / 빌드 27286736**용 비공식 유저 한글화입니다. 현재 버전은 **v0.2.1-beta.1**입니다.
 
 카드 이름과 효과, 키워드 툴팁, 적, 대화, UI를 번역합니다. 번역 문구 3,151개를 수록했으며, 제작진 이름·기호·키 이름·의도적인 글자 깨짐 연출 등 92개는 원문을 유지합니다. 모든 카드 조합과 후반 이벤트를 실기 검증한 것은 아닙니다.
 
@@ -13,7 +13,7 @@ Windows Steam **0.7.3 / 빌드 27063374**용 비공식 유저 한글화입니다
 ## 설치
 
 1. 게임을 완전히 종료합니다.
-2. Releases에서 `ShroomAndGloom-Korean-v0.2.0-beta.1-win-x64.zip`을 받습니다. GitHub의 `Source code (zip)`은 설치 파일이 아닙니다.
+2. Releases에서 `ShroomAndGloom-Korean-v0.2.1-beta.1-win-x64.zip`을 받습니다. GitHub의 `Source code (zip)`은 설치 파일이 아닙니다.
 3. Steam 라이브러리 → 게임 우클릭 → 관리 → 로컬 파일 탐색을 엽니다.
 4. ZIP 안의 `ShroomKorean` 폴더를 `Shroom and Gloom.exe`가 있는 폴더에 그대로 풀어 넣습니다.
 5. `ShroomKorean\한글패치 설치.bat`을 실행합니다. ‘설치 완료’가 나오면 창을 닫습니다.

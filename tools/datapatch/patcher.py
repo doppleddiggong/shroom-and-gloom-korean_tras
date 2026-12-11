@@ -16,7 +16,7 @@ from pathlib import Path
 import UnityPy
 
 HERE = Path(__file__).resolve().parent
-VERSION = '0.2.0'
+VERSION = '0.2.1'
 BACKUP_DIR = 'ShroomKorean-backup'
 STATE_FILE = 'ShroomKorean-state.json'
 
@@ -28,12 +28,12 @@ RESOURCES = 'Shroom and Gloom_Data/resources.assets'
 SHARED1 = 'Shroom and Gloom_Data/sharedassets1.assets'
 MODIFIED = [EN_BUNDLE, CATALOG, RESOURCES, SHARED1]
 
-# resources.assets object ids (game 0.7.3)
-KO_FONT = 43485          # NotoSansSC-Bold SDF -> Korean
+# resources.assets object ids (game 0.7.5)
+KO_FONT = 43515          # NotoSansSC-Bold SDF -> Korean
 KO_ATLAS = 4061          # its atlas texture
 KO_MATERIAL = 1          # its material
-CONDENSED = 43481        # falls back to sharedassets0 NotoSansSC-Regular (2, 27)
-COMICRAFT = (43477, 43478)  # fall back to WDXLLubrifontSC only
+CONDENSED = 43511        # falls back to sharedassets0 NotoSansSC-Regular (2, 27)
+COMICRAFT = (43507, 43508)  # fall back to WDXLLubrifontSC only
 SHARED1_CONDENSED_OUTLINE = 299  # falls back to (5, 27); (4, x) is resources.assets
 
 MULT_JOINER = re.compile(r'(\[MULTIPLICITY_[A-Z_]+\])(\[JOINER=WORD_[A-Z_]+\])')

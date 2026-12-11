@@ -627,6 +627,8 @@
   "QUEST_REDEEM_GLOOM_LEVEL_ADDITIONAL": "모든 캐릭터의 어둠 단계 [PNUM] 해금!",
   "PROMPT_LEARNT_SOMETHING": "무언가를 배웠습니다...",
   "PROMPT_GLOOM_TAKES_NOTICE": "어둠이 눈치챘습니다...",
+  "PROMPT_GLOOM_CONSUMES_CARD": "소멸",
+  "PROMPT_GLOOM_EXILES_CARD": "추방",
   "PROMPT_WORLD_GETS_STRONGER": "세상이 더 강해집니다...",
   "QUEST_REDEEM_BORDERS_TITLE": "테두리 해금!",
   "QUEST_REDEEM_BORDERS_DETAIL": "호기심에 대한 보상입니다!",
